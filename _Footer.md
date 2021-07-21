@@ -8,8 +8,8 @@
 定时任务 crontab -l    #50 15 * * * python /home/daedb/cctest/timeset/settime.py >> /home/daedb/cctest/timeset/settime1.log 2>&1 </dev/null
 开机自启动 /etc/rc.d/rc.local 
 磁盘读写速率\
-写： dd if=/dev/sdl1 of=test.bin bs=5k count=100000 conv=fdatasync\
-    （ dd if=/dev/zero of=test.bin bs=5k count=100000 conv=fsync）\
-       (dd if=/dev/zero of=test.bin bs=5k count=100000)\
-每次写入5k,写入1万次\
-读： dd if=test.bin  of=/dev/null\
+> 写： dd if=/dev/sdl1 of=test.bin bs=5k count=100000 conv=fdatasync\
+>     （ dd if=/dev/zero of=test.bin bs=5k count=100000 conv=fsync）\
+>        (dd if=/dev/zero of=test.bin bs=5k count=100000)\
+> 每次写入5k,写入1万次\
+> 读： dd if=test.bin  of=/dev/null\
