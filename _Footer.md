@@ -12,5 +12,6 @@
 >        （ dd if=/dev/zero of=test.bin bs=5k count=100000 conv=fsync）
 >        (dd if=/dev/zero of=test.bin bs=5k count=100000)\
 > 每次写入5k,写入1万次\
-> 读： dd if=test.bin  of=/dev/null\
+> 读： dd if=test.bin  of=/dev/null\  
+
 代理登录  ssh -C -f -N -g -L 29085:192.168.62.64:29085 rhino@10.45.150.171
