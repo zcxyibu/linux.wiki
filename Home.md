@@ -1,5 +1,5 @@
 jar包解压 jar -xvf hello.jar\
-jar包压缩 jar -cvfoM hello.jar /zc
+jar包压缩 jar -cvfoM hello.jar /zc\
 防火墙  systemctl status firewalld.service\
 清理缓存  echo 3 > /proc/sys/vm/drop_caches\
 替换  sed -i  's/zhouchao/zhou1chao1/g'  \`grep -rl 'zhouchao' ./\`\
