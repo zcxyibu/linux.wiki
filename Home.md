@@ -18,4 +18,4 @@ jar包压缩 jar -cvfoM hello.jar /zc\
 
 软链接 ln -s zc/ zc1  将zc软链接到zc1\
 代理登录  ssh -C -f -N -g -L 29085:192.168.62.64:29085 rhino@10.45.150.171\
-环境变量区别  ~/.bashrc 用户不一定登录，只要以该用户身份运行命令就行、~/.bash_profile 只有用户登录才生效\
+环境变量区别  \~/.bashrc 用户不一定登录，只要以该用户身份运行命令就行、\~/.bash_profile 只有用户登录才生效\
